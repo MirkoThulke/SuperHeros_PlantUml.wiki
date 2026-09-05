@@ -1,1 +1,1 @@
-Welcome to the SuperHeros_PlantUml wiki!
+![Camera](Docs/DSC_0102.JPG)
