@@ -1,1 +1,1 @@
-![Camera](Docs/DSC_0102.JPG)
+![superheros](out/superheros/superheros.png)
